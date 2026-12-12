@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pouria Laghaee — Clinical Bioinformatics</title>
+  <meta name="description" content="Pouria Laghaee, PhD researcher in the Claassen Lab at the University of Tübingen. Machine learning for single-cell biology, imaging flow cytometry and biomedical imaging.">
+  <link rel="icon" href="assets/img/mark.svg">
+  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <noscript>
+    <style>
+      .menu, .topics canvas { display: none }
+      @media (max-width: 900px) {
+        header { position: static }
+        .bar { flex-wrap: wrap; height: auto; padding: 14px 0 }
+        nav { display: flex; position: static; flex-basis: 100%; flex-wrap: wrap; order: 1; padding: 0; gap: 12px; box-shadow: none; font-size: 14px }
+      }
+    </style>
+  </noscript>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about"><img src="assets/img/mark.svg" width="39" height="39" alt="">Pouria Laghaee</a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="pill cv" href="CV.pdf" download="Pouria-Laghaee-CV.pdf">Download CV <svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="about" aria-label="About me">
+      <div class="wrap intro">
+        <div class="bio">
+          <p class="eyebrow">PhD researcher in bioinformatics</p>
+          <h1>Pouria <em>Laghaee</em></h1>
+          <p class="summary">I develop machine learning methods for single-cell biology and biomedical imaging at the <a href="https://claassenlab.github.io/people.html">Claassen Lab</a>, University of Tübingen.</p>
+          <div class="actions">
+            <a class="pill primary" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <div class="social">
+              <a href="https://github.com/pourialaghayee" aria-label="GitHub" title="GitHub"><img src="assets/img/github.svg" width="23" height="23" alt=""></a>
+              <a href="https://scholar.google.com/citations?user=n7gAgBYAAAAJ" aria-label="Google Scholar" title="Google Scholar"><img src="assets/img/scholar.svg" width="25" height="25" alt=""></a>
+              <a href="https://www.linkedin.com/in/pourialaghaee/" aria-label="LinkedIn" title="LinkedIn"><img src="assets/img/linkedin.svg" width="22" height="22" alt=""></a>
+            </div>
+          </div>
+        </div>
+        <div class="art">
+          <canvas class="cloud" width="1500" height="1500" aria-hidden="true"></canvas>
+          <div class="portrait"><img src="assets/img/pouria-laghaee.webp" width="1250" height="1875" alt="Pouria Laghaee in front of a whiteboard" fetchpriority="high"></div>
+          <canvas class="stream" width="1500" height="1500" aria-hidden="true"></canvas>
+        </div>
+        <button class="motion" type="button" aria-label="Pause animation" title="Pause animation" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path class="pause" d="M9 6v12m6-12v12"/><path class="play" d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <section id="research" class="tint">
+      <div class="wrap section">
+        <h2>Research <em>interests</em></h2>
+        <div class="topics">
+          <article>
+            <canvas width="820" height="350" aria-hidden="true"></canvas>
+            <h3>Cell segmentation</h3>
+            <p>I developed CytoTseg to trace cell boundaries at high speed. In GPU benchmarks, our compact models segmented 2,000 images in under two seconds.</p>
+            <a class="link" href="https://github.com/pourialaghayee/CytoTSeg">Explore CytoTseg <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </article>
+          <article>
+            <canvas width="820" height="350" aria-hidden="true"></canvas>
+            <h3>Imaging flow cytometry</h3>
+            <p>Through NEXTSCREEN, I work with experimental teams to classify cells from images acquired as they flow through a microscope.</p>
+            <a class="link" href="https://www.nextscreen-msca.eu/">Visit NEXTSCREEN <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </article>
+          <article>
+            <canvas width="820" height="350" aria-hidden="true"></canvas>
+            <h3>Single-cell genomics</h3>
+            <p>I use graph neural networks to learn how cells relate to one another and identify cell populations from single-cell RNA sequencing data.</p>
+            <a class="link" href="https://github.com/pourialaghayee/scVAG">Explore scVAG <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="wrap section">
+      <div class="section-title">
+        <h2>Publications <em>&amp; preprints</em></h2>
+        <a class="link" href="https://scholar.google.com/citations?user=n7gAgBYAAAAJ">Google Scholar <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <article class="paper">
+        <div class="venue">2026 <span>bioRxiv · Preprint</span></div>
+        <div>
+          <h3><a href="https://doi.org/10.64898/2026.12.02.770805">CytoTSeg: Efficient Segmentation for Single-Cell Imaging Cytometry via Teacher–Student Learning</a></h3>
+          <p><strong>S. Laghaee</strong>, S. Das, S. Stavrakis, A. deMello, M. Claassen</p>
+          <a class="link" href="https://github.com/pourialaghayee/CytoTSeg">Code <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="venue">2024 <span>Heliyon</span></div>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.heliyon.2024.e40732">scVAG: Unified single-cell clustering via variational-autoencoder integration with Graph Attention Autoencoder</a></h3>
+          <p><strong>S. Laghaee</strong>, M. Eskandarian, M. Fereidoon, S. Koohi</p>
+          <a class="link" href="https://github.com/pourialaghayee/scVAG">Code <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="venue">2023 <span>BMC Genomics</span></div>
+        <div>
+          <h3><a href="https://doi.org/10.1186/s12864-023-09344-y">An optimized graph-based structure for single-cell RNA-seq cell-type classification based on non-linear dimension reduction</a></h3>
+          <p>S. Akbari Rokn Abadi*, <strong>S. P. Laghaee*</strong>, S. Koohi</p>
+          <small>* Equal contribution</small>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" class="tint">
+      <div class="wrap section history">
+        <h2>Experience <em>&amp; education</em></h2>
+        <div>
+          <article>
+            <span>Nov 2024 – Present</span>
+            <h3>PhD in Computer Science</h3>
+            <p>University of Tübingen · <a href="https://claassenlab.github.io/people.html">Claassen Lab</a></p>
+            <p>Marie Skłodowska-Curie Doctoral Fellow in the <a href="https://www.nextscreen-msca.eu/consortium/">NEXTSCREEN consortium</a> and scholar at the <a href="https://imprs.is.mpg.de/scholars">International Max Planck Research School for Intelligent Systems</a>.</p>
+          </article>
+          <article>
+            <span>Jun – Aug 2026</span>
+            <h3>Research secondment at ETH Zürich</h3>
+            <p>I worked with the deMello Group to integrate CytoTseg into their workflow for measuring cell deformability.</p>
+          </article>
+          <article>
+            <span>2020 – 2023</span>
+            <h3>MSc in Computer Engineering, Bioinformatics</h3>
+            <p>Sharif University of Technology · Tehran, Iran</p>
+          </article>
+          <article>
+            <span>2016 – 2020</span>
+            <h3>BSc in Computer Engineering</h3>
+            <p>Semnan University · Semnan, Iran</p>
+          </article>
+          <a class="link" href="CV.pdf">View full CV <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Get in <em>touch</em></h2>
+      <p>I welcome questions about my work and ideas for collaborations in single-cell biology and imaging.</p>
+      <a class="link email" href="mailto:seyedpouria.laghaee@med.uni-tuebingen.de">seyedpouria.laghaee@med.uni-tuebingen.de <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Seyedpouria Laghaee</span>
+    <a class="link" href="#about">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>
